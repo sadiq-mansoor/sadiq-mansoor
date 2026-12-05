@@ -72,7 +72,7 @@ inspect, and extend them.
     <td width="50%" valign="top">
       <h3><a href="https://eeg-classification.sadiqmansoor.tech/">EEG State Classification</a></h3>
       <p><strong>Reproducible ML study across real EEG datasets.</strong></p>
-      <p>How preprocessing order &amp; regularisation jointly affect generalisation on imbalanced EEG — 3 benchmarks, 5 hypotheses tested for statistical significance. <a href="https://github.com/sadiq-mansoor/ML_project">Code →</a></p>
+      <p>How preprocessing order &amp; regularisation jointly affect generalisation on imbalanced EEG — 3 benchmarks, 5 hypotheses tested for statistical significance. <a href="https://github.com/sadiq-mansoor/EEG_Based_Classification">Code →</a></p>
       <p>
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
         <img src="https://img.shields.io/badge/imbalanced--learn-2563EB?style=flat" />
@@ -84,8 +84,8 @@ inspect, and extend them.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://provenance.sadiqmansoor.tech/">Provenance</a></h3>
-      <p><strong>Media-literacy platform for spotting AI-generated content.</strong></p>
-      <p>Interactive learning around C2PA metadata, provenance chains, and deepfake detection — making AI-detection skills accessible.</p>
+      <p><strong>Media-literacy platform for spotting AI-generated content.</strong> <em>(with Faisal Hakimi)</em></p>
+      <p>Interactive learning around C2PA metadata, provenance chains, and deepfake detection — making AI-detection skills accessible. Scored 4.4/5 at the UNESCO Youth Hackathon 2025. <a href="https://github.com/sadiq-mansoor/Provenance_UNESCO">Code →</a></p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -136,27 +136,9 @@ inspect, and extend them.
 
 ---
 
-## What I Optimize For
+## Production Work
 
-| Area | What I care about |
-| --- | --- |
-| Reproducibility | Documented data sources, dependency files, and experiments another engineer can rerun from scratch. |
-| Model credibility | Honest metrics, validation boundaries, baseline comparisons, and clearly stated failure modes. |
-| Product usability | Interfaces that expose model behavior clearly instead of hiding it inside notebooks. |
-| Repository quality | Clean READMEs, safe secret handling, sensible structure, and focused, deployable projects. |
-
----
-
-## GitHub Snapshot
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sadiq-mansoor&show_icons=true&hide_border=true&count_private=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadiq-mansoor&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=sadiq-mansoor&hide_border=true" alt="GitHub streak" />
-</p>
+- **Automated trading system (Famble, client engagement)**: co-designed and deployed with Faisal Hakimi; now running in a live client environment. Covers market analysis, trade execution, basket management, risk controls, and exception handling, validated across a wide range of market scenarios. *(Client code, not public.)*
 
 ---
 
