@@ -12,8 +12,8 @@
   <a href="https://x.com/SadiqM_IMS">
     <img src="https://img.shields.io/badge/X-@SadiqM__IMS-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="mailto:sadiqmjalali111@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sadiqmjalali111%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:sadiqmansoor.epost@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sadiqmansoor.epost%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
